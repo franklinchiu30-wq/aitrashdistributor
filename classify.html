@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Upload a photograph and identify a waste item with WasteLens AI." />
+  <meta name="theme-color" content="#08271d" />
+  <title>Try the AI — WasteLens AI</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="classifier-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header classifier-header">
+    <a class="brand" href="index.html" aria-label="WasteLens AI home">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span>WasteLens<span class="brand-dot">AI</span></span>
+    </a>
+    <nav class="simple-nav" aria-label="Classifier navigation">
+      <a href="index.html">Back to overview</a>
+      <span class="demo-badge" id="modeBadge">Demo mode</span>
+    </nav>
+  </header>
+
+  <main id="main" class="classifier-main">
+    <section class="classifier-intro page-shell">
+      <div>
+        <p class="eyebrow">Image classification</p>
+        <h1>What are you<br /><span>throwing away?</span></h1>
+      </div>
+      <p>Upload a clear image of one item. The model will return its likely material, confidence score and suggested waste stream.</p>
+    </section>
+
+    <section class="classifier-workspace page-shell" aria-labelledby="workspace-title">
+      <h2 class="sr-only" id="workspace-title">Waste image classifier</h2>
+
+      <div class="upload-panel">
+        <div class="panel-label"><span>01</span><p>Choose an image</p></div>
+
+        <input type="file" id="imageInput" accept="image/jpeg,image/png,image/webp" hidden />
+        <button class="drop-zone" id="dropZone" type="button" aria-describedby="uploadHelp">
+          <div class="drop-icon" aria-hidden="true"><span></span><b>↑</b></div>
+          <strong>Drop your image here</strong>
+          <span>or click to browse</span>
+          <small id="uploadHelp">JPG, PNG or WEBP · maximum 8 MB</small>
+        </button>
+
+        <div class="image-preview" id="imagePreview" hidden>
+          <img id="previewImage" alt="Selected image preview" />
+          <div class="preview-overlay">
+            <button type="button" class="small-button" id="changeImage">Change image</button>
+            <button type="button" class="small-button small-button-danger" id="removeImage">Remove</button>
+          </div>
+        </div>
+
+        <div class="upload-error" id="uploadError" role="alert" hidden></div>
+        <button class="button button-lime classify-button" id="classifyButton" type="button" disabled><span>Identify this item</span><span aria-hidden="true">→</span></button>
+      </div>
+
+      <div class="result-panel" aria-live="polite">
+        <div class="panel-label"><span>02</span><p>Model result</p></div>
+
+        <div class="result-empty" id="resultEmpty">
+          <div class="result-radar" aria-hidden="true"><span></span><span></span><span></span><i></i></div>
+          <h3>Waiting for an image</h3>
+          <p>Your classification result will appear here after the scan.</p>
+        </div>
+
+        <div class="result-loading" id="resultLoading" hidden>
+          <div class="loading-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+          <h3>Analysing image…</h3>
+          <p>Running visual features through the classifier.</p>
+        </div>
+
+        <div class="result-content" id="resultContent" hidden>
+          <div class="result-topline"><span class="prediction-label">Top prediction</span><span class="confidence-chip" id="confidenceChip">0%</span></div>
+          <h3 id="resultLabel">Material</h3>
+          <p class="result-description" id="resultDescription"></p>
+
+          <div class="confidence-block">
+            <div><span>Model confidence</span><b id="confidenceText">0%</b></div>
+            <div class="confidence-bar"><span id="confidenceBar"></span></div>
+          </div>
+
+          <div class="disposal-card">
+            <span class="disposal-icon" aria-hidden="true">↺</span>
+            <div><span>Suggested waste stream</span><strong id="resultBin">Recycling</strong><p id="resultAdvice"></p></div>
+          </div>
+
+          <div class="alternatives"><span>Other possibilities</span><div id="alternativesList"></div></div>
+          <button class="text-button" type="button" id="scanAnother">Scan another image <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="classifier-note page-shell">
+      <span class="note-mark">i</span>
+      <p><strong>Prototype note:</strong> this page runs in demo mode until your team adds the model API address near the top of <code>classifier.js</code>. The upload flow is already prepared for a multipart image request.</p>
+    </section>
+  </main>
+
+  <footer class="classifier-footer"><span>WasteLens AI prototype</span><a href="index.html">Return home ↗</a></footer>
+  <script src="classifier.js"></script>
+</body>
+</html>

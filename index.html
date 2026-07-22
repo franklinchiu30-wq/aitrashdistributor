@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="WasteLens AI identifies waste materials from uploaded images and helps users choose the correct recycling stream." />
+  <meta name="theme-color" content="#08271d" />
+  <title>WasteLens AI — Intelligent waste recognition</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="index.html" aria-label="WasteLens AI home">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span>WasteLens<span class="brand-dot">AI</span></span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="sr-only">Toggle navigation</span>
+      <span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+      <a href="#platform">Platform</a>
+      <a href="#data">Data</a>
+      <a href="#process">How it works</a>
+      <a href="#impact">Impact</a>
+      <a class="nav-cta" href="classify.html">Try the AI <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-dark">
+      <div class="page-shell hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Visual intelligence for waste</p>
+          <h1>See waste.<br /><span>Sort smarter.</span></h1>
+          <p class="hero-intro">
+            Upload a photograph and let your computer-vision model recognise the item,
+            estimate confidence and direct it to the right waste stream.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-lime" href="classify.html">Identify an item <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#platform">Explore the platform <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-stats" aria-label="Platform highlights">
+            <div><strong>1</strong><span>image upload</span></div>
+            <div><strong>AI</strong><span>classification</span></div>
+            <div><strong>1</strong><span>clear result</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="scanner-card">
+            <div class="scanner-topbar">
+              <span>LIVE MATERIAL SCAN</span>
+              <span class="model-ready"><i></i> MODEL READY</span>
+            </div>
+            <div class="scanner-image-wrap">
+              <img src="assets/uv-plastic-dataset.jpg" alt="Colour-coded plastic packaging photographed for a material recognition dataset" />
+              <span class="scan-line" aria-hidden="true"></span>
+              <span class="detection-box detection-one" aria-hidden="true"><b>HDPE 98%</b></span>
+              <span class="detection-box detection-two" aria-hidden="true"><b>PET 94%</b></span>
+              <span class="detection-box detection-three" aria-hidden="true"><b>PP 91%</b></span>
+            </div>
+          </div>
+          <div class="result-float">
+            <span class="result-icon">✓</span>
+            <div><span>Material family</span><strong>Rigid plastic packaging</strong></div>
+            <b>97.8%</b>
+          </div>
+          <div class="image-caption">Lab dataset / material-level recognition</div>
+        </div>
+      </div>
+
+      <div class="hero-ticker" aria-hidden="true">
+        <div>
+          <span>PLASTIC</span><i>•</i><span>GLASS</span><i>•</i><span>METAL</span><i>•</i><span>PAPER</span><i>•</i><span>ORGANIC</span><i>•</i>
+          <span>PLASTIC</span><i>•</i><span>GLASS</span><i>•</i><span>METAL</span><i>•</i><span>PAPER</span><i>•</i><span>ORGANIC</span><i>•</i>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro-section section-light" id="platform">
+      <div class="page-shell intro-grid">
+        <p class="section-index reveal">01 / The platform</p>
+        <div class="intro-copy reveal">
+          <h2>A clearer way to understand what we throw away.</h2>
+          <p>
+            WasteLens is a ready-to-use front end for your own image-classification model.
+            It gives people a fast, visual journey from photograph to material result while
+            your model provides the intelligence behind the interface.
+          </p>
+        </div>
+        <aside class="metric-card reveal">
+          <span class="metric-label">Built for integration</span>
+          <strong>1 API</strong>
+          <p>Connect the trained model later without rebuilding the website.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="data-section section-cream" id="data">
+      <div class="page-shell split-layout">
+        <div class="media-panel reveal">
+          <img src="assets/dataset-comparison.jpg" alt="Diagram comparing industrial, laboratory, brand-level and synthetic waste datasets" loading="lazy" />
+          <div class="media-label"><span>Dataset design</span><b>Multiple visual conditions</b></div>
+        </div>
+        <div class="split-copy reveal">
+          <p class="section-index">02 / Training data</p>
+          <h2>Built to learn from waste in every form.</h2>
+          <p>
+            A strong recognition system needs more than clean product photographs. Your model can be trained across laboratory images,
+            real industrial objects, brand-level packaging and synthetic examples so it performs in the conditions users actually face.
+          </p>
+          <div class="data-list">
+            <div><span>01</span><p><strong>Object recognition</strong> Detect the individual item in a busy image.</p></div>
+            <div><span>02</span><p><strong>Material recognition</strong> Distinguish plastic, paper, metal, glass and more.</p></div>
+            <div><span>03</span><p><strong>Confidence scoring</strong> Show uncertainty instead of hiding it.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps-section section-lime" id="process">
+      <div class="page-shell">
+        <div class="section-heading reveal">
+          <p class="section-index">03 / How it works</p>
+          <h2>From photo to answer<br />in three clear steps.</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <span class="step-number">01</span>
+            <div class="step-symbol upload-symbol" aria-hidden="true"><span></span><b>↑</b></div>
+            <h3>Upload an image</h3>
+            <p>Choose a clear photograph from a phone or computer, or drag it straight into the scanner.</p>
+          </article>
+          <article class="step-card reveal">
+            <span class="step-number">02</span>
+            <div class="step-symbol network-symbol" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+            <h3>Run the model</h3>
+            <p>The image is sent to your model endpoint and classified by material, object or custom category.</p>
+          </article>
+          <article class="step-card reveal">
+            <span class="step-number">03</span>
+            <div class="step-symbol result-symbol" aria-hidden="true"><span>PLASTIC</span><b>97%</b></div>
+            <h3>Return guidance</h3>
+            <p>Users receive a prediction, confidence score, alternatives and a recommended waste stream.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="impact-section section-light" id="impact">
+      <div class="page-shell impact-grid">
+        <div class="impact-copy reveal">
+          <p class="section-index">04 / Real-world impact</p>
+          <h2>Better recognition can create cleaner recycling streams.</h2>
+          <p>
+            Waste is messy, compressed and inconsistent. A simple upload experience can help people understand materials before disposal,
+            while the same model architecture can later support larger sorting and recovery workflows.
+          </p>
+          <a class="button button-dark" href="classify.html">Open the AI scanner <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="impact-image reveal">
+          <img src="assets/recycling-facility.jpg" alt="Large compacted bales of recyclable packaging at a recycling facility under a rainbow" loading="lazy" />
+          <figcaption><span>Real waste environment</span><b>From individual items to material recovery</b></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="capabilities-section section-dark">
+      <div class="page-shell capabilities-grid">
+        <div class="capabilities-copy reveal">
+          <p class="section-index">05 / Model-ready</p>
+          <h2>The interface is ready before the model is.</h2>
+          <p>Use the built-in demo mode for presentations now. Connect the real endpoint when your model is ready and keep the same user journey.</p>
+          <a class="button button-lime" href="classify.html">Test demo mode <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="feature-stack">
+          <article class="feature-row reveal"><span>A</span><div><h3>Material classification</h3><p>Display plastic, glass, paper, metal, organic waste, e-waste or your own labels.</p></div><b>↗</b></article>
+          <article class="feature-row reveal"><span>%</span><div><h3>Confidence breakdown</h3><p>Show the strongest prediction and alternative classes so the result stays transparent.</p></div><b>↗</b></article>
+          <article class="feature-row reveal"><span>↺</span><div><h3>Disposal guidance</h3><p>Map each class to a recycling stream, preparation step or local disposal instruction.</p></div><b>↗</b></article>
+          <article class="feature-row reveal"><span>API</span><div><h3>Simple integration</h3><p>Add one public HTTPS API URL in the JavaScript file when the backend is available.</p></div><b>↗</b></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta section-lime">
+      <div class="page-shell final-cta-inner reveal">
+        <p>Ready to test it?</p>
+        <h2>Give waste<br />a clear identity.</h2>
+        <a class="circle-link" href="classify.html" aria-label="Open the AI waste classifier">↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-dark">
+    <div class="page-shell footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-large" href="#top">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span>WasteLens<span class="brand-dot">AI</span></span>
+        </a>
+        <p>Computer vision for clearer waste decisions.</p>
+      </div>
+      <div class="footer-links">
+        <div><span>Explore</span><a href="#platform">Platform</a><a href="#data">Training data</a><a href="#process">How it works</a></div>
+        <div><span>Product</span><a href="classify.html">Try the AI</a><a href="README.md">Setup notes</a><a href="mailto:hello@example.com">Contact</a></div>
+      </div>
+    </div>
+    <div class="page-shell footer-bottom"><span>© <span id="year"></span> WasteLens AI</span><span>Original website created for this project.</span></div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
