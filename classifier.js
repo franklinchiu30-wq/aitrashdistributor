@@ -22,7 +22,7 @@
  *   ]
  * }
  */
-const API_ENDPOINT = "";
+const API_ENDPOINT = "https://waste-ai-api-1sg0.onrender.com/predict";
 
 const MAX_SIZE = 8 * 1024 * 1024;
 const ACCEPTED_TYPES = ["image/jpeg", "image/png", "image/webp"];
